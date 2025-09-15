@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Public Transport Vehicles</title>
+ 
+</head>
+<body>
+  <div class="container">
+    <h2> Public Transport Vehicles</h2>
+    <ul id="vehicle-list"></ul>
+  </div>
+
+  <script>
+  
+  let vehicles = ["Bus", "Jeepney", "Tricycle", "Taxi", "Train", "Ferry"];
+
+for (let i = 0; i < vehicles.length; i++) {
+  console.log((i + 1) + ". " + vehicles[i]);
+
+}
+    console.log('\n \n');
+    let fruits = ["Apple", "Banana", "Mango", "Orange"];
+
+for (let i = 0; i < fruits.length; i++) {
+  console.log("Fruit:", fruits[i]);
+}
+console.log('\n \n');
+    let students={
+        mark:["math","Science","chemistry"],    
+        mike:["english","Physics"],
+        Matt:["Quantim","Mechanics","Forensics"],
+    }
+    for(let student in students){
+        console.log(student + "s favorite subject: ");
+    }
+    for(let subject of students[student]){
+console.log("-" + subject);
+    }
+
+
+  </script>
+</body>
+</html>

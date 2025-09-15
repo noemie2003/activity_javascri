@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart</title>
+</head>
+<body>
+    <script>
+        function WelcomeMessage(){
+            console.log("Welcome to the Shopping Cart!");
+        }
+
+        function ShowCartCount(){
+            let apples = 3;
+            let bananas = 5;
+            let total = apples + bananas;
+            console.log("Total item in cart:", total);
+        }
+        WelcomeMessage();
+        ShowCartCount();
+
+        function addItem(item="Unknown Item",quanlity){
+            console.log('Added ${quantity} ${item}(s) to the cart.');
+        }
+        addItem("Apple", 4);
+        addItem("banana", 5);
+        addItem(undefined, 3);
+
+        function calculateDiscount(price){
+            return price * 0.8;
+        }
+        let discountPrice = calculateDiscount(100);
+        console.log("Discounted price:", discountPrice);
+
+        function isFreeShipping(total){
+            return total > 50;
+        }
+        console.log("free shipping on 60?", isFreeShipping(60));
+        console.log("free shipping on 30?", isFreeShipping(30));
+
+        function multiplyPrice(price, qty){
+            return price * qty;
+        }
+        
+        function checkout(price, qty){
+            let subtotal = multiplyPrice(price,qty);
+            let tax = subtotal * 0.08;
+            return subtotal + tax;
+        }
+        console.log("Check total:", checkout(20,3));
+
+        let storeName = "FresMart";
+        function priceStore(){
+            console.log("Store Name:", storeName);
+            let section = "Produce";
+            console.log("Section:", section);
+        }
+        priceStore();
+
+        console.log("Items before declaration", items);
+        var items = 10;
+        console.log("Items after declaration:", items);
+
+    </script>
+</body>
+</html>
